@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Análisis Heurístico ResearchXL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-icon">🔬</span>
+          <div>
+            <h1>ResearchXL Heurístico</h1>
+            <p>Análisis de UX & CRO basado en el framework de CXL Institute</p>
+          </div>
+        </div>
+        <div class="badge">Powered by Claude AI</div>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Form -->
+      <section class="form-section" id="form-section">
+        <div class="card form-card">
+          <h2>Analiza cualquier página web</h2>
+          <p class="subtitle">Ingresa una URL y obtén un análisis heurístico completo en segundos usando el framework ResearchXL</p>
+
+          <form id="analysis-form">
+            <div class="input-group">
+              <label for="url-input">URL de la página</label>
+              <div class="input-row">
+                <input
+                  type="text"
+                  id="url-input"
+                  placeholder="https://ejemplo.com/landing-page"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <button type="submit" id="submit-btn">
+                  <span class="btn-text">Analizar</span>
+                  <span class="btn-icon">→</span>
+                </button>
+              </div>
+              <p class="input-hint">Ejemplos: páginas de aterrizaje, checkout, home, producto...</p>
+            </div>
+          </form>
+
+          <!-- Framework dimensions preview -->
+          <div class="dimensions-preview">
+            <h3>Las 6 dimensiones ResearchXL que se analizan:</h3>
+            <div class="dimensions-grid">
+              <div class="dim-item"><span>🎯</span> Relevancia y Claridad</div>
+              <div class="dim-item"><span>⚡</span> Fricción</div>
+              <div class="dim-item"><span>🎭</span> Distracción</div>
+              <div class="dim-item"><span>💡</span> Motivación</div>
+              <div class="dim-item"><span>🛡️</span> Ansiedad y Confianza</div>
+              <div class="dim-item"><span>🧭</span> Orientación</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Loading -->
+      <section class="loading-section hidden" id="loading-section">
+        <div class="card loading-card">
+          <div class="loader"></div>
+          <h2>Analizando la página...</h2>
+          <p>Extrayendo contenido y aplicando el framework ResearchXL</p>
+          <div class="loading-steps">
+            <div class="step active" id="step-1">📥 Cargando la página</div>
+            <div class="step" id="step-2">🔍 Extrayendo contenido</div>
+            <div class="step" id="step-3">🤖 Analizando con IA</div>
+            <div class="step" id="step-4">📊 Generando reporte</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="results-section hidden" id="results-section">
+        <div class="results-header">
+          <div>
+            <h2>Reporte de Análisis Heurístico</h2>
+            <p id="result-url" class="result-url"></p>
+          </div>
+          <div class="results-actions">
+            <button class="btn-secondary" id="copy-btn">📋 Copiar</button>
+            <button class="btn-secondary" id="new-analysis-btn">+ Nuevo análisis</button>
+          </div>
+        </div>
+
+        <div class="card results-card">
+          <div id="analysis-content" class="analysis-content"></div>
+        </div>
+      </section>
+
+      <!-- Error -->
+      <section class="error-section hidden" id="error-section">
+        <div class="card error-card">
+          <span class="error-icon">⚠️</span>
+          <h2>Error al analizar</h2>
+          <p id="error-message"></p>
+          <button class="btn-primary" id="retry-btn">Intentar de nuevo</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Framework ResearchXL por <a href="https://cxl.com" target="_blank">CXL Institute</a> · Análisis generado por IA — úsalo como punto de partida, no como verdad absoluta</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
